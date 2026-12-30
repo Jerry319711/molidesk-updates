@@ -1,19 +1,20 @@
 {
-  "version": "0.9.76",
+  "version": "0.9.78",
   "notes": {
-    "zh": "启动后自动检查版本，支持分段续传和失败回退。\n永久激活显示绿色对勾，原设备可联网核验预览版买断授权。\n升级保留模型、设置和聊天记录。",
-    "en": "Check for updates on startup, resume verified downloads and recover from failed launches. Permanent licenses show a green check. Eligible preview licenses can be revalidated on the same device. Models, settings and chats stay in place."
+    "zh": "更新站超时时自动切换 GitHub 备用线路，分段并行下载。\n临时断网会自动重连，重开应用后可继续下载。已校验分片会保留。\n安装失败可回退，模型、设置、对话和授权保存在原数据目录。",
+    "en": "Automatic GitHub fallback with parallel downloads. Reconnect after interruptions or resume verified blocks after reopening. Roll back if startup fails. Models, settings, chats and device credentials stay in place."
   },
-  "size": 31520345,
-  "sha256": "d5564261846731b2f086fdd7b40c721e86b9e2bcd865ad08e202ed7773f20c5e",
+  "size": 36999895,
+  "sha256": "fc1f5df4dfd5faa57501a3cceabe0e02bf324931b1a13ce055f695841a594a7d",
   "blocks": [
-    "5061d83473dd3560ff08a4260e3aaf9173f631eb40ee9b0c806d418609e5e8ee",
+    "6fccda4df706241b7f9530af4f6f9475d5071c94277f1738a1cb38ce9d7bad84",
     "c2f299192ee7d4d74611c923e19364a8080e5747df7f6499e36c44fc1d13a3a8",
-    "f12f0149f1e200495f5f16f28f2da3c2f80b55727311239c10be4a3f34d52280",
-    "93ede4773bc4487f33e67f5c5cf48f31d7718a0e67f3bde3ab53f76e4acf978a",
-    "640ffc907f471ee4a1591a2ab814c3c1eb8c2e38e2bba713e1069a11cf032811",
-    "c82625210276ea509a39b0ff6b8726ca41630eb81525b01b0df1c3a2ff45dd31",
-    "2cbe4ad73e386a4e7a9070b0932e96a757036389fbb777f60582f4369feca524",
-    "f38e9869927936eb601c064072d8ddc97859ff28b2b5c6b141659b50d8035e16"
+    "0bfb249d3963071b901ea2594c20cfa850af5bec6caeb19ad06b3e1514c75fa3",
+    "9776b4092a6c33af55ec0a6e0da3ad900ce36269d2961422b7b9037f397f6474",
+    "9217218dfbc48e3d7997df5d9c8bea33eca99f10394b46a59198d08d49767bdd",
+    "11cd1070c28b235e9ce91fcad82d1363d3df55aa041064cf32a5d7479f6836c4",
+    "ef9642e7fd4230aadd900101be5d1b604fa4742222f178f949abb6f89b3ab1d5",
+    "5b45bccaf4c1147f1683e045f62fd3d111a5843b5a4f97eda3d8618ded486d69",
+    "93dfac8b1dde96102e2a68dcf0bb01ad465aa1ef58bafb7fd322a2969524f17e"
   ]
 }
